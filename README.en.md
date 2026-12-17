@@ -1,7 +1,8 @@
 # CareTrace
 
 > [!WARNING]
-> This repository contains only material approved for public release. Templates with sample data replace all personal information and original prompts used in the app.
+> This repository includes only the features of a private client project that both parties agreed to make public.
+> All personal information and original prompts used in the app have been replaced with sample data templates, so further tuning is required before use.
 
 [한국어](README.md)
 
