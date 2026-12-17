@@ -1,14 +1,23 @@
 # CareTrace
 
+> [!WARNING]
+> This repository contains only material approved for public release. Templates with sample data replace all personal information and original prompts used in the app.
+
 [한국어](README.md)
 
 ## 1. Overview
 
 CareTrace is an Electron app that turns a childcare teacher’s notes into family updates, classroom journals and individual observation reports. The React interface and FastAPI backend show how records are linked, reviewed and exported to Hangul (HWPX).
 
+For the project background, data model and document generation workflow, see the [CareTrace portfolio (PDF, in Korean)](assets/CareTrace.pdf).
+
 ## 2. Motivation
 
-Teachers described the same activity several times for different readers. Even with AI drafts, they still had to explain earlier events, check details and move text into the center’s forms.
+CareTrace began with a proposal I emailed to several childcare centers. I wanted to become an AI transformation (AX) engineer who helps people improve their own workflows even if they have little experience with AI. I was especially interested in systems that could observe how people work, identify recurring problems and improve over time.
+
+I studied ontologies to model the relationships between people, activities and records. I also explored retrieval-augmented generation (RAG) to bring relevant records into an AI response. Building examples taught me how to check the results, but working with curated data gave me little practice in spotting real-world exceptions or deciding which techniques would help.
+
+Childcare stood out because teachers have to complete several kinds of paperwork alongside caring for children. I proposed automating that paperwork with AI, and a center that replied hired me to develop CareTrace. Through on-site observation and teacher interviews, I learned that even teachers who already used AI still had to describe the same activity for each document, review drafts and copy the text into the center’s forms.
 
 ## 3. Three problems and solutions
 
