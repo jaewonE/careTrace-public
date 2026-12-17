@@ -1,0 +1,13 @@
+{
+  "type": "object",
+  "properties": {
+    "areas": {"type": "array", "items": {"type": "object", "properties": {
+      "area": {"type": "string"}, "now": {"type": "string"}, "months": {"type": "array", "items": {"type": "string"}}},
+      "required": ["area", "now", "months"]}},
+    "interests": {"type": "array", "items": {"type": "object", "properties": {
+      "text": {"type": "string"}, "months": {"type": "array", "items": {"type": "string"}}}, "required": ["text", "months"]}},
+    "home": {"type": "array", "items": {"type": "object", "properties": {
+      "text": {"type": "string"}, "months": {"type": "array", "items": {"type": "string"}}}, "required": ["text", "months"]}}
+  },
+  "required": ["areas", "interests", "home"]
+}

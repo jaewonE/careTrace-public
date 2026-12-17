@@ -1,0 +1,22 @@
+{
+  "type": "object",
+  "properties": {
+    "samples": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "label": {"type": "string"},
+          "reflected": {"type": "string", "enum": ["yes", "partly", "no", "na"]},
+          "note": {"type": "string"},
+          "unintended": {"type": "string"},
+          "noise": {"type": "string"}
+        },
+        "required": ["label", "reflected", "note", "unintended", "noise"]
+      }
+    },
+    "summary": {"type": "string"},
+    "recommend": {"type": "string", "enum": ["apply", "revise", "discard"]}
+  },
+  "required": ["samples", "summary", "recommend"]
+}

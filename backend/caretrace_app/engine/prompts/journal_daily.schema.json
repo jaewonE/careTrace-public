@@ -1,0 +1,8 @@
+{"type": "object",
+ "properties": {"paragraphs": {"type": "array", "items": {"type": "object",
+   "properties": {"tag": {"type": "string"}, "curriculum": {"type": "string"}, "text": {"type": "string"},
+                  "evidence": {"type": "array", "items": {"type": "string"}},
+                  "change": {"type": "string", "enum": ["none", "first", "extended"]},
+                  "compared": {"type": "array", "items": {"type": "string"}}},
+   "required": ["tag", "curriculum", "text", "evidence", "change", "compared"]}}},
+ "required": ["paragraphs"]}

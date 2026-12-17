@@ -1,0 +1,18 @@
+# Demo / journal_weekly
+
+## WEEK
+{{WEEK}}
+## NEXT_THEME
+{{NEXT_THEME}}
+## EXPECTATION
+{{EXPECTATION}}
+## TOYS
+{{TOYS}}
+## PREVIOUS_PLAN
+{{PREVIOUS_PLAN}}
+## DAYS
+{{DAYS}}
+## CONTEXT
+{{CONTEXT}}
+{{POLICY_SECTION}}
+{{STYLE_SECTION}}

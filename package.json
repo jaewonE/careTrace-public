@@ -1,0 +1,17 @@
+{
+  "name": "caretrace-public",
+  "version": "0.0.1",
+  "private": true,
+  "productName": "CareTrace Public",
+  "description": "CareTrace portfolio demo",
+  "main": "main.js",
+  "author": "careTrace",
+  "scripts": {
+    "setup": "npm ci --prefix web && uv sync --project backend --frozen",
+    "build": "npm run build --prefix web",
+    "start": "npm run build && electron ."
+  },
+  "devDependencies": {
+    "electron": "45.3.1"
+  }
+}

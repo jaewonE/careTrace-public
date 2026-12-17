@@ -1,0 +1,22 @@
+# Demo / journal_daily
+
+## AGE
+{{AGE}}
+## DATE
+{{DATE}}
+## CURRICULUM
+{{CURRICULUM}}
+## TAGS
+{{TAGS}}
+## PREVIOUS
+{{PREVIOUS}}
+## CONTEXT
+{{CONTEXT}}
+## NOTICE_MEMO
+{{NOTICE_MEMO}}
+## NOTICE
+{{NOTICE}}
+{{POLICY_SECTION}}
+{{STYLE_SECTION}}
+## INPUT
+{{INPUT}}

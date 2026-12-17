@@ -1,0 +1,9 @@
+{
+  "type": "object",
+  "properties": {
+    "change": {"type": "boolean"},
+    "block": {"type": "string"},
+    "explanation": {"type": "string"}
+  },
+  "required": ["change", "block", "explanation"]
+}

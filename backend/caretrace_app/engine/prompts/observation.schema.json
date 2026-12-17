@@ -1,0 +1,19 @@
+{
+  "type": "object",
+  "properties": {
+    "observation": {"type": "array", "items": {"type": "string"}},
+    "areas": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "code": {"type": "string"},
+          "text": {"type": "string"}
+        },
+        "required": ["code", "text"]
+      }
+    },
+    "note": {"type": "string"}
+  },
+  "required": ["observation", "areas", "note"]
+}

@@ -1,0 +1,16 @@
+{
+ "type": "object",
+ "properties": {
+  "plays": {"type": "array", "items": {"type": "object", "properties": {
+   "key": {"type": "string"}, "name": {"type": "string"},
+   "setting": {"type": "string", "enum": ["실내", "바깥놀이", "특별활동", "행사", "일상"]},
+   "materials": {"type": "array", "items": {"type": "string"}},
+   "support": {"type": "string"}, "cause": {"type": "string"}},
+   "required": ["key", "name", "setting", "materials", "support", "cause"]}},
+  "observations": {"type": "array", "items": {"type": "object", "properties": {
+   "who": {"type": "string"}, "written": {"type": "string"}, "play": {"type": "string"},
+   "kind": {"type": "string", "enum": ["play", "routine", "home"]}, "scene": {"type": "string"}},
+   "required": ["who", "written", "play", "kind", "scene"]}}
+ },
+ "required": ["plays", "observations"]
+}

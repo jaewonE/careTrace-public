@@ -1,0 +1,24 @@
+[project]
+name = "caretrace-app"
+version = "0.0.1"
+description = "careTrace 데스크톱 앱 백엔드"
+requires-python = ">=3.11"
+dependencies = [
+    "fastapi",
+    "mcp>=1.10,<2",
+    "python-multipart>=0.0.33",
+    "uvicorn",
+]
+
+[dependency-groups]
+dev = [
+    "pytest",
+    "httpx",
+]
+
+[tool.uv]
+package = false
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

@@ -1,0 +1,14 @@
+# Demo / observation
+
+## AGE
+{{AGE}}
+## AREAS
+{{AREAS}}
+## CURRICULUM
+{{CURRICULUM}}
+## NOTE_MEMO
+{{NOTE_MEMO}}
+{{POLICY_SECTION}}
+{{STYLE_SECTION}}
+## OBSERVATION
+{{OBSERVATION}}

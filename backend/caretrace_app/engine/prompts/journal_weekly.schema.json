@@ -1,0 +1,96 @@
+{
+ "type": "object",
+ "properties": {
+  "next_plan": {
+   "type": "string"
+  },
+  "interests": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "properties": {
+     "interest": {
+      "type": "string"
+     },
+     "plan": {
+      "type": "string"
+     },
+     "evidence": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      }
+     }
+    },
+    "required": [
+     "interest",
+     "plan",
+     "evidence"
+    ]
+   }
+  },
+  "followed": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "properties": {
+     "plan": {
+      "type": "string"
+     },
+     "plays": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      }
+     }
+    },
+    "required": [
+     "plan",
+     "plays"
+    ]
+   }
+  },
+  "expectation": {
+   "type": "string"
+  },
+  "special": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "properties": {
+     "weekday": {
+      "type": "string",
+      "enum": [
+       "월",
+       "화",
+       "수",
+       "목",
+       "금"
+      ]
+     },
+     "name": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "weekday",
+     "name"
+    ]
+   }
+  },
+  "toys": {
+   "type": "array",
+   "items": {
+    "type": "string"
+   }
+  }
+ },
+ "required": [
+  "next_plan",
+  "interests",
+  "followed",
+  "expectation",
+  "special",
+  "toys"
+ ]
+}

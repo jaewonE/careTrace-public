@@ -1,0 +1,8 @@
+# Demo / card
+
+## AGE
+{{AGE}}
+## RECORDS
+{{RECORDS}}
+{{POLICY_SECTION}}
+{{STYLE_SECTION}}
