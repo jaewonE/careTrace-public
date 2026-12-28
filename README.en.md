@@ -1,7 +1,7 @@
 # CareTrace
 
 > [!WARNING]
-> This repository includes only the features of a private client project that both parties agreed to make public.
+> This repository includes only the features from the first version of a private client project that both parties agreed to make public.
 > All personal information and original prompts used in the app have been replaced with sample data templates, so further tuning is required before use.
 
 [한국어](README.md)
@@ -28,11 +28,37 @@ Childcare stood out because teachers have to complete several kinds of paperwork
 | Invented activity tags and invalid curriculum codes were hard to spot. | Remove unrecognized tags, check curriculum codes and retry a daily journal once if validation fails. Teachers can review remaining warnings. |
 | Copying drafts into Hangul forms meant retyping the same information. | Assemble document fields into HWPX files. If saved and current class details differ, the teacher chooses which values to keep. |
 
-## 4. Expected impact
+## 4. Key features
+
+### 4.1 Daily notes and childcare logs from one memo
+
+Teachers describe the day in their own words. The app creates a class note, a personal note about each child’s day, and a childcare log in one go.
+
+https://github.com/user-attachments/assets/9bf0ae7c-c116-4bcc-bec9-53955738e1d7
+
+### 4.2 Observation journals and Hangul documents from a month of notes
+
+Each story becomes part of the child’s record. Choose a moment to write an observation and interpret it by developmental domain, then export it as a Hangul file (HWPX).
+
+https://github.com/user-attachments/assets/6bb6ae1e-3103-416e-85a2-d9e03de47b96
+
+### 4.3 Correct related documents with one request
+
+Tell the chat what went wrong, such as a misspelled name. The app finds every document about the event, previews the changes, and applies them all at once.
+
+https://github.com/user-attachments/assets/c9cf3472-19ae-4454-bd8d-063fb3df3db8
+
+### 4.4 Create a new document tab in chat
+
+When you need a new document, such as a contest entry, ask the app to create a tab and fill it with details from your saved records.
+
+https://github.com/user-attachments/assets/84f0ceb5-90fa-485c-b114-9fae3a0b6238
+
+## 5. Expected impact
 
 Teachers can trace an interpretation back to what they observed. Less time spent retyping and formatting leaves more time to review each child’s record.
 
-## 5. Public edition
+## 6. Public edition
 
 This repository is a portfolio reference. It omits real user and center data, conversations, photos, experiments, evaluation and revision history, and distribution tools. Input fields and sample rules stand in for private prompts. Local sample responses replace live model calls. HWPX exports use a new paragraph layout with fictional text and field descriptions. They exclude original free text and photos.
 
